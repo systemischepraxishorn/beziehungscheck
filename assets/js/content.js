@@ -245,5 +245,5 @@
   };
 
   global.BC_CONTENT = { approved: approved, ui: ui, bookingUrl: "https://calendly.com/julianehorn/30min", /* bestätigt von Juliane Horn, 07.12.2026 */
-    legalUrl: "https://beacons.ai/systemischepraxishorn/impressumdatenschutz" /* Impressum & Datenschutz, bestätigt von Juliane Horn, 09.12.2026 */ };
+    legalUrl: "https://systemischepraxishorn.de/impressum/" /* Impressum, neue Adresse von Juliane Horn, 23.12.2026 */ };
 })(typeof window !== "undefined" ? window : globalThis);
