@@ -16,16 +16,18 @@
 
   /* ================= A: FREIGEGEBENE TEXTE ================= */
 
+  /* Bezeichnung „14 Fragen für dich“, Beschreibung und Button: Vorgabe von Juliane Horn, 29.12.2026
+     (ersetzt „Beziehungscheck“ und „Selbstcheck“ in allen sichtbaren Texten und im PDF) */
   var approved = {
     brandLine: "Systemische Praxis Horn", /* geändert auf Wunsch von Juliane Horn, 07.12.2026 */
 
     start: {
       title: "Wie nah bist du dir selbst, wenn du anderen nah bist?",
-      subtitle: "Ein systemischer Selbstcheck zu deinen Beziehungsmustern.",
+      subtitle: "Interaktive Selbstreflexion zu deinen Beziehungsmustern",
       intro:
         "Welche Muster begegnen dir in deinen Beziehungen? Wie erlebst du dich selbst innerhalb dieser Beziehungen? Und wo wünschst du dir mehr Handlungsspielraum?",
       meta: "Kostenlos · ca. 5 Minuten · Ohne Registrierung",
-      button: "Selbstcheck starten"
+      button: "Jetzt reflektieren"
     },
 
     context: {
@@ -196,13 +198,13 @@
       ],
       classificationHeading: "Fachliche Einordnung",
       classification: [
-        "Der Beziehungscheck ist ein eigenständig entwickeltes Instrument zur Selbstreflexion. Seine Konzeption orientiert sich an etablierten systemischen Fachkonzepten sowie wissenschaftlichen Erkenntnissen zur Selbstdifferenzierung, Bindung, Beziehungsgestaltung und Körperwahrnehmung.",
-        "Er ist kein wissenschaftlich validiertes Testverfahren und ersetzt keine individuelle professionelle Beratung."
+        "„14 Fragen für dich“ ist ein eigenständig entwickeltes Instrument zur Selbstreflexion. Seine Konzeption orientiert sich an etablierten systemischen Fachkonzepten sowie wissenschaftlichen Erkenntnissen zur Selbstdifferenzierung, Bindung, Beziehungsgestaltung und Körperwahrnehmung.",
+        "Es ist kein wissenschaftlich validiertes Testverfahren und ersetzt keine individuelle professionelle Beratung."
       ]
     },
 
     transparency:
-      "Dieser Selbstcheck dient der persönlichen Reflexion. Er orientiert sich an wissenschaftlich untersuchten Konzepten der Selbstdifferenzierung, der Bindungsforschung, der interpersonalen Beziehungsgestaltung und der Körperwahrnehmung. Der Fragebogen selbst ist kein wissenschaftlich validiertes Testverfahren und ersetzt keine individuelle professionelle Beratung."
+      "„14 Fragen für dich“ dient der persönlichen Reflexion. Das Angebot orientiert sich an wissenschaftlich untersuchten Konzepten der Selbstdifferenzierung, der Bindungsforschung, der interpersonalen Beziehungsgestaltung und der Körperwahrnehmung. Der Fragebogen selbst ist kein wissenschaftlich validiertes Testverfahren und ersetzt keine individuelle professionelle Beratung."
   };
 
   /* ================= B: HILFSTEXTE (Freigabe ausstehend) ================= */
@@ -229,8 +231,8 @@
       "Ein gut untersuchtes Beispiel für Wechselwirkungen ist das Muster, in dem eine Person das Gespräch sucht und die andere sich zurückzieht. Je mehr die eine drängt, desto mehr zieht sich die andere zurück, und umgekehrt. Darauf beruht der Abschnitt zu den Wechselwirkungen.",
       "Interozeption ist die Wahrnehmung von Signalen aus dem eigenen Körper, etwa Atmung, Anspannung oder Unruhe. Wer solche Signale bemerkt, kann eigene Reaktionen in Beziehungen oft früher erkennen. Darauf beziehen sich die Frage zur Körperwahrnehmung und die körperorientierten Impulse."
     ],
-    scienceNote: "Die Fragen des Beziehungschecks stammen nicht aus den genannten Fragebögen. Die Arbeiten beschreiben Konzepte, an denen sich der Beziehungscheck orientiert.",
-    pdfScienceHint: "Erläuterungen dazu, wie die einzelnen Konzepte mit dem Beziehungscheck zusammenhängen, findest du im Beziehungscheck unter „Wissenschaftliche Grundlagen“.",
+    scienceNote: "Die 14 Fragen stammen nicht aus den genannten Fragebögen. Die Arbeiten beschreiben Konzepte, an denen sich „14 Fragen für dich“ orientiert.",
+    pdfScienceHint: "Erläuterungen dazu, wie die einzelnen Konzepte mit den 14 Fragen zusammenhängen, findest du in „14 Fragen für dich“ unter „Wissenschaftliche Grundlagen“.",
     legal: "Impressum & Datenschutz", /* von Juliane Horn vorgegeben, 09.12.2026 */
     legalPending: "Impressum & Datenschutz: Link fehlt",
     scienceBack: "Zurück",
@@ -240,8 +242,8 @@
     pdfDeclined: "Das Speichern wurde abgebrochen.",
     pdfError: "Das PDF konnte nicht erstellt werden. Bitte versuche es noch einmal.",
     pdfNote: "Das PDF entsteht nur auf deinem Gerät. Deine Antworten werden dabei nicht übermittelt.",
-    pdfFilename: "Beziehungscheck-Auswertung.pdf",
-    pdfFooter: "Systemischer Beziehungscheck · Systemische Praxis Horn"
+    pdfFilename: "14-Fragen-fuer-dich-Auswertung.pdf",
+    pdfFooter: "14 Fragen für dich · Systemische Praxis Horn"
   };
 
   global.BC_CONTENT = { approved: approved, ui: ui, bookingUrl: "https://calendly.com/julianehorn/30min", /* bestätigt von Juliane Horn, 07.12.2026 */

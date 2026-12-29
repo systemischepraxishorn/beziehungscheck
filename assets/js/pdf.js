@@ -68,7 +68,7 @@
         var fname = x.f.file.split("/").pop();
         doc.addFileToVFS(fname, x.data); doc.addFont(fname, x.f.name, x.f.style);
       });
-      doc.setProperties({ title: "Beziehungscheck – Deine Auswertung", creator: A.brandLine });
+      doc.setProperties({ title: "14 Fragen für dich: Deine Auswertung", creator: A.brandLine });
 
       var W = 210, H = 297, M = 20, CW = W - 2 * M, BOTTOM = H - 22, y = M;
       var PT = 0.3528; // mm pro pt
@@ -98,7 +98,7 @@
       font("WorkSans", "normal", 10, C.efeu); doc.text(A.brandLine, M + (logo ? 12 : 0), y + 5.5);
       y += 15;
       block(UI.resultTitle, { font: "Gotu", size: 24, lh: 1.15, after: 1 });
-      block("Systemischer Beziehungscheck · " + today(), { size: 9, color: C.efeu, after: 4 });
+      block("14 Fragen für dich · " + today(), { size: 9, color: C.efeu, after: 4 });
 
       // Inhalt aus der gemeinsamen Gliederung
       window.BC_COMPOSE.outline(fb).forEach(function (it) {
